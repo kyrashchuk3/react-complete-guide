@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: linear-gradient(180deg, #091f1c, #1e2b2a); color: #e1eeeb; min-height: 100vh; padding-bottom: 3rem; }
+#header { text-align: center; padding: 2.5rem 1rem 1rem; }
+#header h1 { margin: 0; font-size: 2rem; color: #48f8c8; }
+#user-input { max-width: 30rem; margin: 2rem auto; padding: 1.5rem; border-radius: 6px; background: linear-gradient(180deg, #307e6c, #2b996d); }
+.input-group { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.input-group p { margin: 0; }
+label { display: block; font-size: .75rem; font-weight: 700; text-transform: uppercase; margin-bottom: .25rem; }
+input { width: 100%; padding: .5rem; font: inherit; border: 1px solid #76c0ae; border-radius: 4px; background: transparent; color: #c2e9e0; }
+#result { max-width: 52rem; width: 92%; margin: 2rem auto; padding: 1rem; table-layout: fixed; border-spacing: 1rem; text-align: right; }
+#result thead { font-size: .7rem; color: #83e6c0; }
+#result tbody { font-family: monospace; font-size: .85rem; color: #c2e9e0; }
+.center { text-align: center; }
+@media (max-width: 600px) { .input-group { grid-template-columns: 1fr; } }

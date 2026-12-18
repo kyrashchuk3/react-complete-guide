@@ -1,0 +1,10 @@
+{
+  "name": "react-complete-guide",
+  "private": true,
+  "description": "Завдання та практичні проєкти курсу «React - The Complete Guide (incl. Next.js, Redux)» (Udemy)",
+  "workspaces": ["sections/*"],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  }
+}
